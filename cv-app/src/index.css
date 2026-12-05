@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Newsreader";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url(/fonts/newsreader-latin.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url(/fonts/jakarta-latin.woff2) format("woff2");
+}
+
+@theme {
+  --color-paper: #f6f5f0;
+  --color-ink: #15181c;
+  --color-accent: #0f5c4d;
+  --color-muted: #5b625f;
+  --color-line: #e3e1d8;
+  --color-tint: #e9f1ee;
+  --font-display: "Newsreader", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body { @apply bg-paper text-ink font-sans leading-relaxed antialiased; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+}
+
+@media print {
+  @page { size: A4; margin: 10mm; }
+  body { background: #fff; font-size: 10pt; }
+  a { color: inherit; text-decoration: none; }
+  .portfolio-page { font-size: 8.8pt; line-height: 1.25; }
+}

@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en-ID">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kristian Handoko Wijaya · Engineering Manager</title>
+<meta name="description" content="Kristian Handoko Wijaya is an Engineering Manager at Team Ruby, Ruparupa ecosystem, with eight years at PT Omni Digitama Internusa (Kawan Lama Internusa).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f5f0; --card:#ffffff; --ink:#15181c; --accent:#0f5c4d;
+  --muted:#5b625f; --line:#e3e1d8; --tint:#e9f1ee;
+  --display:'Newsreader',Georgia,serif;
+  --body:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* Topbar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(246,245,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
+.brand{font-family:var(--display);font-weight:600;font-size:1.15rem;text-decoration:none;color:var(--ink);white-space:nowrap}
+.topbar nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.topbar nav::-webkit-scrollbar{display:none}
+.topbar nav a{padding:6px 11px;border-radius:999px;font-size:.84rem;font-weight:600;color:var(--muted);text-decoration:none;white-space:nowrap}
+.topbar nav a:hover,.topbar nav a:focus-visible{background:var(--tint);color:var(--accent);outline:none}
+
+section{padding:44px 0 4px}
+h2{font-family:var(--display);font-weight:500;font-size:clamp(1.6rem,3vw,2.1rem);line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}
+.eyebrow{font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 6px}
+.lede{color:var(--muted);margin:0 0 22px;max-width:70ch}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+/* Hero */
+.hero{margin-top:28px;display:grid;grid-template-columns:1fr 260px;gap:32px;align-items:center;padding:36px}
+.hero h1{font-family:var(--display);font-weight:500;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.05;margin:0 0 6px;letter-spacing:-.02em}
+.role{font-weight:600;color:var(--accent);margin:0 0 16px}
+.hero p.summary{margin:0 0 20px;max-width:60ch}
+.contact{list-style:none;padding:0;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.92rem;color:var(--muted)}
+.contact a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+.contact a:hover{border-color:var(--accent);color:var(--accent)}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{font:inherit;font-size:.9rem;font-weight:600;display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;border:1px solid var(--accent);background:var(--accent);color:#fff;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--accent)}
+.btn:hover{filter:brightness(1.12)}
+.btn.alt:hover{background:var(--tint);filter:none}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.portrait{width:100%;aspect-ratio:1/1;border-radius:20px;overflow:hidden;background:var(--tint);position:relative;border:1px solid var(--line)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+.portrait .initials{display:none;position:absolute;inset:0;align-items:center;justify-content:center;font-family:var(--display);font-size:4.5rem;font-weight:500;color:var(--accent)}
+.portrait.fallback .initials{display:flex}
+.photo-note{font-size:.76rem;color:var(--muted);margin:8px 0 0;text-align:center}
+
+/* Snapshot */
+.snap{text-align:left}
+.snap strong{display:block;font-family:var(--display);font-weight:500;font-size:1.7rem;line-height:1.15;color:var(--accent)}
+.snap span{font-size:.86rem;color:var(--muted)}
+
+/* Case studies */
+.case h3,.col h3,.lead h3{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.25;margin:0 0 12px}
+.case dl{margin:0}
+.case dt{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-top:12px}
+.case dd{margin:2px 0 0;font-size:.94rem}
+
+ul.clean{margin:0;padding-left:18px}
+ul.clean li{margin-bottom:9px}
+ul.clean li:last-child{margin-bottom:0}
+.col h4{margin:0 0 10px;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.col p.sub{color:var(--muted);font-size:.92rem;margin:-6px 0 12px}
+
+/* Timeline */
+.timeline{position:relative;margin:0;padding:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding-left:36px;margin-bottom:18px}
+.timeline li::before{content:"";position:absolute;left:0;top:28px;width:16px;height:16px;border-radius:50%;background:var(--card);border:3px solid var(--accent)}
+.timeline .card{padding:22px 24px}
+.when{font-size:.8rem;font-weight:700;letter-spacing:.06em;color:var(--accent);margin:0}
+.timeline h3{font-family:var(--display);font-weight:600;font-size:1.3rem;margin:2px 0 0;line-height:1.25}
+.timeline .org{color:var(--muted);font-size:.92rem;margin:0 0 12px}
+.edu li::before{top:22px}
+.edu .card{padding:18px 24px}
+.edu h3{font-size:1.15rem}
+.edu .org{margin:0}
+
+/* Tags */
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.tags li{font-size:.84rem;font-weight:500;padding:5px 12px;border-radius:999px;background:var(--tint);color:var(--accent);border:1px solid #cfe1db}
+
+footer{padding:44px 0 56px;color:var(--muted);font-size:.86rem;text-align:center}
+
+/* Toast */
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.25s}
+#toast.show{opacity:1;transform:translateX(-50%)}
+
+@media (max-width:900px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  .hero{grid-template-columns:1fr;padding:24px;gap:22px}
+  .portrait-wrap{order:-1;max-width:200px}
+  .g2{grid-template-columns:1fr}
+  .brand{display:none}
+  .topbar .wrap{height:52px}
+}
+@media (max-width:420px){
+  .g4{grid-template-columns:1fr}
+}
+
+@media print{
+  @page{margin:14mm}
+  body{background:#fff;font-size:11pt}
+  .topbar,.actions,.photo-note,#toast{display:none!important}
+  section{padding-top:22px}
+  .card,.timeline li{break-inside:avoid;page-break-inside:avoid}
+  .card{box-shadow:none}
+  .hero{margin-top:0}
+  .grid{gap:10px}
+  a{color:inherit;text-decoration:none}
+  footer{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top">Kristian H. Wijaya</a>
+    <nav aria-label="Sections">
+      <a href="#snapshot">Snapshot</a>
+      <a href="#cases">Case studies</a>
+      <a href="#skillset">Skillset</a>
+      <a href="#judgment">Judgment</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#experience">Experience</a>
+      <a href="#scope">Tech scope</a>
+      <a href="#education">Education</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+  <!-- Hero -->
+  <div class="card hero">
+    <div>
+      <p class="eyebrow">Engineering Manager · Team Ruby</p>
+      <h1>Kristian Handoko Wijaya</h1>
+      <p class="role">Ruparupa ecosystem · PT Omni Digitama Internusa (Kawan Lama Internusa)</p>
+      <p class="summary">I joined Ruparupa as a frontend intern fixing production issues, went on to co-own TAHU, led technical delivery for Informa and Azko B2B as Tech Lead, and now manage Team Ruby as Engineering Manager. After eight years in one ecosystem, I focus on keeping delivery steady, handoffs clean and trade-offs visible early.</p>
+      <ul class="contact">
+        <li>📍 Bekasi, West Java</li>
+        <li><a href="tel:+6285885552323">+62 858-8555-2323</a></li>
+        <li><a href="mailto:kristian.handoko@yahoo.co.id">kristian.handoko@yahoo.co.id</a></li>
+        <li><a href="https://www.linkedin.com" target="_blank" rel="noopener">Kristian Handoko Wijaya</a></li>
+      </ul>
+      <div class="actions">
+        <button class="btn" type="button" onclick="window.print()">Save PDF</button>
+        <button class="btn alt" type="button" id="copyEmail">Copy Email</button>
+        <a class="btn alt" href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn alt" href="tel:+6285885552323">Call</a>
+      </div>
+    </div>
+    <div class="portrait-wrap">
+      <div class="portrait" id="portrait">
+        <img src="profile.jpg" alt="Portrait of Kristian Handoko Wijaya" onerror="this.style.display='none';this.parentNode.classList.add('fallback')">
+        <div class="initials" aria-hidden="true">KH</div>
+      </div>
+      <p class="photo-note">Place a square photo named profile.jpg next to this file.</p>
+    </div>
+  </div>
+
+  <!-- Snapshot -->
+  <section id="snapshot">
+    <div class="grid g4">
+      <div class="card snap"><strong>8 years</strong><span>At PT Omni Digitama Internusa</span></div>
+      <div class="card snap"><strong>Intern -&gt; EM</strong><span>Grown within one ecosystem</span></div>
+      <div class="card snap"><strong>B2C &amp; B2B</strong><span>Ruparupa, Informa and Azko</span></div>
+      <div class="card snap"><strong>M.T.I. BINUS</strong><span>Master of Informatics, 2024</span></div>
+    </div>
+  </section>
+
+  <!-- Case studies -->
+  <section id="cases">
+    <p class="eyebrow">Selected case studies</p>
+    <h2>Constraint, then the call</h2>
+    <p class="lede">Three pieces of work, framed by the constraint I faced and the decision I made.</p>
+    <div class="grid g3">
+      <article class="card case">
+        <h3>Informa &amp; Azko B2B</h3>
+        <dl>
+          <dt>Constraint</dt>
+          <dd>B2B buyers needed their own login, terms-of-payment and manual checkout flows, while the storefront surfaces (Homepage, PDP, category) still had to feel consistent with Ruparupa.</dd>
+          <dt>Call</dt>
+          <dd>Led delivery of the storefront and B2B auth, terms-of-payment and manual checkout together with customer, order and negotiation dashboards, so sales teams could work the same orders buyers placed.</dd>
+        </dl>
+      </article>
+      <article class="card case">
+        <h3>Cross-brand customer unification</h3>
+        <dl>
+          <dt>Constraint</dt>
+          <dd>Informa, Azko and Toys Kingdom customers lived in separate accounts, and merging them touched several teams' modules at once.</dd>
+          <dt>Call</dt>
+          <dd>Managed delivery of the merge into Ruparupa, then protected continuity afterwards with structured documentation and explicit module ownership handoffs.</dd>
+        </dl>
+      </article>
+      <article class="card case">
+        <h3>TAHU self-serve promo CMS</h3>
+        <dl>
+          <dt>Constraint</dt>
+          <dd>Promotion pages depended on developers for every campaign, which slowed marketing and pulled engineers off product work.</dd>
+          <dt>Call</dt>
+          <dd>Co-owned TAHU as a self-serve toolset: event microsites, Banner Dashboard, reusable multi-page CMS Blocks and Popup Banners that non-engineers can operate.</dd>
+        </dl>
+      </article>
+    </div>
+  </section>
+
+  <!-- Skillset -->
+  <section id="skillset">
+    <p class="eyebrow">Engineering Manager skillset</p>
+    <h2>Hard skills and soft skills, as mechanisms</h2>
+    <p class="lede">Each item describes something I run, not a trait I claim.</p>
+    <div class="grid g2">
+      <div class="card col">
+        <h4>Hard skills</h4>
+        <ul class="clean">
+          <li><strong>Review standards.</strong> Code review expectations are written down, so quality does not depend on who happens to review.</li>
+          <li><strong>Level-based delegation.</strong> Work is handed over according to each engineer's level, which keeps the manager off the critical path.</li>
+          <li><strong>Sprint-lock alignment.</strong> Schedule trade-offs, external dependencies and tracking gaps are raised with product and business before the sprint locks.</li>
+          <li><strong>Handoff documentation.</strong> Module ownership and structured docs are updated whenever a brand, account model or team changes.</li>
+          <li><strong>Delivery instrumentation.</strong> Mixpanel and Google Analytics events plus CLS, TTFB and FCP checks show whether a release behaves as intended.</li>
+          <li><strong>Applied AI tooling.</strong> A multi-turn AWS Bedrock dashboard agent turns technical marketing docs into setup steps, system behaviour, expected outcomes and pre-launch risk flags.</li>
+        </ul>
+      </div>
+      <div class="card col">
+        <h4>Soft skills</h4>
+        <ul class="clean">
+          <li><strong>Surfacing trade-offs early.</strong> I state the cost of each option in planning, so surprises do not arrive during delivery.</li>
+          <li><strong>Making expectations explicit.</strong> WFH norms, review rules and ownership are agreed in the open, which prevents quiet misunderstandings.</li>
+          <li><strong>Translating across functions.</strong> I restate technical constraints in product and business terms, and business goals as engineering scope.</li>
+          <li><strong>Delegating with context.</strong> Each handover includes the reason, the boundary and who to ask, not only the task.</li>
+          <li><strong>Continuity over heroics.</strong> I would rather write the doc than be the only person who knows.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Judgment -->
+  <section id="judgment">
+    <p class="eyebrow">Software &amp; hardware judgment</p>
+    <h2>How I decide what is worth doing</h2>
+    <p class="lede">Software calls on one side, and the physical constraints that shape what users and teams actually experience on the other.</p>
+    <div class="grid g2">
+      <div class="card col">
+        <h4>Software</h4>
+        <ul class="clean">
+          <li><strong>System boundaries.</strong> Decide which module owns which data and behaviour before building, so later brand or account changes stay contained.</li>
+          <li><strong>Upgrade triage.</strong> Rank dependency and tooling upgrades by risk and payoff. For example, moving tahu-cms from react-scripts 4.0.3 to 5.0.1 brought Webpack 5 and Babel up to date.</li>
+          <li><strong>Query cost.</strong> Check the cost of aggregations and cache lookups (MongoDB 3.6 Aggregation, Redis) before a page depends on them.</li>
+          <li><strong>Tracking gates.</strong> A feature is not ready to ship until its Mixpanel, Google Analytics and DataLayer events are defined and verified.</li>
+          <li><strong>Practical AI.</strong> Use AI where it removes real reading and checking work, such as launch documentation, and keep a person responsible for the outcome.</li>
+        </ul>
+      </div>
+      <div class="card col">
+        <h4>Hardware</h4>
+        <ul class="clean">
+          <li><strong>Mid-tier Android constraints.</strong> Judge mobile screens on mid-range devices, not only on the fastest phone on the desk.</li>
+          <li><strong>Cross-device checks.</strong> Verify layouts and flows across desktop, mobile web and the app before calling them done.</li>
+          <li><strong>Workstation and CI sizing.</strong> Match developer machines and build runners to the build load, since slow feedback loops cost more than the hardware.</li>
+          <li><strong>Component-level fault isolation.</strong> When a device or setup misbehaves, swap or test one component at a time until the faulty part is found.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership -->
+  <section id="leadership">
+    <p class="eyebrow">How I lead</p>
+    <h2>Two roles, two ways of working</h2>
+    <p class="lede">The scope changed between roles, and so did where I spend my attention.</p>
+    <div class="grid g2">
+      <div class="card lead">
+        <h3>As Engineering Manager</h3>
+        <ul class="clean">
+          <li>Set explicit code review standards so quality is consistent across the team.</li>
+          <li>Delegate by level, so people stretch without being left alone.</li>
+          <li>Agree WFH norms that keep communication predictable and avoid manager bottlenecks.</li>
+          <li>Align product, business and engineering before sprint lock.</li>
+          <li>Keep documentation and module ownership current through brand and account changes.</li>
+        </ul>
+      </div>
+      <div class="card lead">
+        <h3>As Tech Lead</h3>
+        <ul class="clean">
+          <li>Own technical delivery from scope to release for B2B Commerce, Growth and Platform work.</li>
+          <li>Break large programmes, such as the customer account merge, into deliverable modules.</li>
+          <li>Keep analytics instrumentation and page performance (CLS, TTFB, FCP) in the definition of done.</li>
+          <li>Stay close to the code, with hands-on involvement in architecture and review.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <p class="eyebrow">Experience</p>
+    <h2>Eight years at Ruparupa</h2>
+    <p class="lede">PT Omni Digitama Internusa (Kawan Lama Internusa), from 2018 to the present.</p>
+    <ol class="timeline">
+      <li>
+        <div class="card">
+          <p class="when">2025 — Present</p>
+          <h3>Engineering Manager</h3>
+          <p class="org">Team Ruby · Ruparupa Ecosystem</p>
+          <ul class="clean">
+            <li>Keep delivery moving through explicit code review standards, level-based delegation and WFH norms that prevent manager bottlenecks.</li>
+            <li>Built a multi-turn AWS Bedrock dashboard agent that turns technical marketing docs into setup steps, system behaviour, expected outcomes and pre-launch risk flags.</li>
+            <li>Protected continuity after Informa B2B, Azko B2B and cross-brand account unification through structured docs and module ownership handoffs.</li>
+            <li>Aligned product, business and engineering before sprint lock by surfacing schedule trade-offs, external dependencies and tracking gaps early.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="when">2022 — 2025</p>
+          <h3>Tech Lead</h3>
+          <p class="org">B2B Commerce, Growth &amp; Platform</p>
+          <ul class="clean">
+            <li>Led technical delivery for Informa B2B and Azko B2B (Homepage, PDP, category, B2B auth, terms-of-payment and manual checkout) plus customer, order and negotiation dashboards.</li>
+            <li>Managed delivery for merging Informa, Azko and Toys Kingdom customer accounts into Ruparupa.</li>
+            <li>Shipped refreshed microsite landing pages, inspiration quiz management, Ruparupa FAQ and product-recommendation workflows.</li>
+            <li>Maintained Mixpanel and Google Analytics instrumentation and steady page performance (CLS, TTFB, FCP).</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="when">2019 — 2021</p>
+          <h3>Frontend Developer / Frontend Engineer</h3>
+          <p class="org">Ruparupa Web, Mobile App &amp; TAHU</p>
+          <ul class="clean">
+            <li>Co-owned TAHU across event microsites, Banner Dashboard, reusable multi-page CMS Blocks and Popup Banners.</li>
+            <li>Built the mobile app Product Detail Page in React Native and styled-components.</li>
+            <li>Upgraded internal tahu-cms tooling from react-scripts 4.0.3 to 5.0.1 (Webpack 5, Babel).</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="when">2018</p>
+          <h3>Frontend Developer Intern (Problem Fixer)</h3>
+          <p class="org">Ruparupa</p>
+          <ul class="clean">
+            <li>Fixed production issues on Ruparupa's PDP (React.js, Express.js, Redis, Redux, Bootstrap 3).</li>
+            <li>Built static info pages (About, Terms &amp; Conditions) and HTML5 email templates.</li>
+            <li>Created responsive HTML scaffolding for the desktop and mobile order-management dashboard.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- Tech scope -->
+  <section id="scope">
+    <p class="eyebrow">Technical scope</p>
+    <h2>Tools I have worked with</h2>
+    <p class="lede">Grouped by area, with no ratings. The experience section shows where each was used.</p>
+    <div class="grid g3">
+      <div class="card">
+        <h4 class="eyebrow">Frontend &amp; Build</h4>
+        <ul class="tags">
+          <li>React.js</li><li>Next.js</li><li>React Native</li><li>styled-components</li><li>Redux</li><li>React Query</li><li>Bootstrap 3</li><li>Webpack 5</li><li>Babel</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4 class="eyebrow">Backend, Cloud &amp; AI</h4>
+        <ul class="tags">
+          <li>Express.js</li><li>Redis</li><li>MongoDB 3.6 Aggregation</li><li>AWS Bedrock</li><li>AWS S3</li><li>CloudFront</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4 class="eyebrow">Search, Data &amp; Delivery</h4>
+        <ul class="tags">
+          <li>Algolia</li><li>Mixpanel</li><li>Google Analytics</li><li>DataLayer</li><li>Scrum</li><li>Technical Documentation</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <p class="eyebrow">Education</p>
+    <h2>Bina Nusantara (BINUS) University</h2>
+    <ol class="timeline edu" style="margin-top:20px">
+      <li>
+        <div class="card">
+          <p class="when">2024</p>
+          <h3>Master of Informatics (S2)</h3>
+          <p class="org">Bina Nusantara (BINUS) University</p>
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="when">2019</p>
+          <h3>Bachelor of Informatics (S1)</h3>
+          <p class="org">Bina Nusantara (BINUS) University</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">Kristian Handoko Wijaya · Bekasi, West Java</div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var email='kristian.handoko@yahoo.co.id';
+  var toast=document.getElementById('toast');
+  function show(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(show.t);show.t=setTimeout(function(){toast.classList.remove('show')},2000);
+  }
+  document.getElementById('copyEmail').addEventListener('click',function(){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(email).then(function(){show('Email copied')},function(){fallback()});
+    }else{fallback()}
+  });
+  function fallback(){
+    var t=document.createElement('textarea');t.value=email;t.style.position='fixed';t.style.opacity='0';
+    document.body.appendChild(t);t.select();
+    try{document.execCommand('copy');show('Email copied')}catch(e){show(email)}
+    document.body.removeChild(t);
+  }
+})();
+</script>
+</body>
+</html>
