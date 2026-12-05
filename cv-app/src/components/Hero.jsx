@@ -70,7 +70,7 @@ export default function Hero() {
           ) : (
             <img
               ref={img}
-              src={`${import.meta.env.BASE_URL}profile.jpg`}
+              src={`${import.meta.env.BASE_URL}photo/kristian-640.jpg`}
               alt="Portrait of Kristian Handoko Wijaya"
               width="520"
               height="520"
@@ -81,9 +81,6 @@ export default function Hero() {
             />
           )}
         </div>
-        <p className="mt-2 text-center text-xs text-muted print:hidden">
-          Place a square photo named profile.jpg in the public folder.
-        </p>
       </div>
 
       <div
