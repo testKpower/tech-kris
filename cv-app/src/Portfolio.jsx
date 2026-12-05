@@ -128,7 +128,7 @@ function PortfolioPhoto() {
   }, []);
 
   return (
-    <div className="relative h-[132px] w-[104px] overflow-hidden border border-[#3d3d3d] bg-[#f2f2ef] print:h-[120px] print:w-[94px]" aria-label="Portrait of Kristian Handoko Wijaya">
+    <div className="relative h-[120px] w-[104px] overflow-hidden border border-[#3d3d3d] bg-[#f2f2ef] print:h-[120px] print:w-[94px]" aria-label="Portrait of Kristian Handoko Wijaya">
       {!failed && (
         <img
           src={`${import.meta.env.BASE_URL}photo/44.jpg`}
