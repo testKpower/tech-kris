@@ -131,7 +131,7 @@ function PortfolioPhoto() {
     <div className="relative h-[132px] w-[104px] overflow-hidden border border-[#3d3d3d] bg-[#f2f2ef] print:h-[120px] print:w-[94px]" aria-label="Portrait of Kristian Handoko Wijaya">
       {!failed && (
         <img
-          src="/profile.jpg"
+          src={`${import.meta.env.BASE_URL}profile.jpg`}
           alt="Portrait of Kristian Handoko Wijaya"
           ref={image}
           width="208"
