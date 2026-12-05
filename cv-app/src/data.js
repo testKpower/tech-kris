@@ -1,7 +1,7 @@
-export const EMAIL = 'kristian.handoko@yahoo.co.id';
+export const EMAIL = 'kristian.handoko97@gmail.com';
 export const PHONE_LABEL = '+62 858-8555-2323';
 export const PHONE_HREF = 'tel:+6285885552323';
-export const LINKEDIN = 'https://www.linkedin.com';
+export const LINKEDIN = 'https://www.linkedin.com/in/kristian-handoko-048363191/';
 
 export const nav = [
   ['snapshot', 'Snapshot'],
