@@ -68,16 +68,17 @@ const experience = [
 ];
 
 const hardSkillGroups = [
-  ['Architecture & Stack', 'Microservices, Modular Monolith, System Design, REST/GraphQL APIs, SOLID, React, React Native, Node.js/Express, Redis, Mastra AI'],
+  ['Architecture & Code', 'Microservices, Monolith, Event-Driven, System Design, REST/GraphQL/API Gateway, SQL/NoSQL, SOLID, Distributed Systems, JavaScript, Python, Go, Java, Rust, React, React Native, Node.js, Redis, Mastra AI'],
   ['DevOps & Reliability', 'CI/CD, AWS, Docker/Kubernetes, Observability, Incident Management, SLA/SLO/SLI'],
-  ['Security', 'OWASP, Secure SDLC, OAuth2/JWT/RBAC, Vulnerability & Data Protection'],
-  ['Engineering Management', 'Agile/Scrum, Capacity Planning, Technical Debt, Budget & Vendor Management'],
-  ['Data & Metrics', 'DORA Metrics, MTTR, Change Failure Rate, Deployment Frequency, Lead Time, Error-free Sessions'],
+  ['Security', 'OWASP, Secure SDLC, Vulnerability Management, OAuth2/JWT/RBAC, Security Incident Response, Data Protection'],
+  ['Engineering Management', 'Project Management, Scrum, Resource Planning, Technical Debt, Engineering Metrics, Budget & Vendor Management'],
+  ['Data & Metrics', 'DORA Metrics, MTTR, Change Failure Rate, Deployment Frequency, Lead Time, Error-free Sessions, SLA Compliance'],
 ];
 
 const softSkills = [
-  'Technical leadership', 'People & performance', 'Hiring & mentoring', 'Stakeholder alignment',
-  'Conflict resolution', 'Strategic trade-offs', 'Cross-team delivery', 'Engineering quality',
+  'Leadership', 'Communication', 'Decision Making', 'Problem Solving',
+  'Conflict Resolution', 'Critical Thinking', 'Strategic Thinking', 'Emotional Intelligence',
+  'Delegation', 'Coaching & Mentoring', 'Negotiation', 'Adaptability',
 ];
 
 const projects = [
