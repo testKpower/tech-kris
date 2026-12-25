@@ -111,23 +111,15 @@ export const experience = [
     ],
   },
   {
-    when: 'Feb 2025 \u2014 Jun 2026',
+    when: 'Mar 2022 \u2014 Jun 2026',
     role: 'Frontend Engineering Lead',
     org: 'PT Omni Digitama Internusa \u00b7 Retail Commerce, Growth & Platform',
     items: [
       'Defined frontend architecture direction—evaluating Micro Frontend vs. Modular Monolith patterns, component architecture standards, and state management strategy across B2C and B2B commerce.',
       'Owned web performance (Google Core Web Vitals), frontend security, observability standards, and technical-debt reduction across storefronts, checkout, CMS, marketing dashboards, and cross-brand account unification (10M+ customers, 2% error rate in 2025 via Clarity).',
-      'Developed four Engineers to lead projects independently from 2025.',
-    ],
-  },
-  {
-    when: 'Mar 2022 \u2014 Jan 2025',
-    role: 'Frontend Lead',
-    org: 'PT Omni Digitama Internusa \u00b7 Multi-brand Retail Commerce',
-    items: [
-      'Managed workload distribution and delivery timelines for 6 developers across multi-brand retail-commerce and event-page initiatives.',
+      'Managed workload distribution and delivery timelines for 6 frontend developers across multi-brand retail-commerce and event-page initiatives.',
       'Ensured reliable Express.js API integrations, UI implementation quality, and release readiness in close coordination with Product and QA.',
-      'Mentored four Engineers who were promoted across 2024 and 2025.',
+      'Interviewed 3 developer candidates, mentored 6 Engineers and 5 Interns—with 4 Engineers promoted across 2024–2025 and 4 developed to lead projects independently since 2025.',
     ],
   },
   {
