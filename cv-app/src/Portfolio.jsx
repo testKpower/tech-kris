@@ -1,4 +1,4 @@
-import { EMAIL, GITHUB, LINKEDIN, PHONE_HREF, PHONE_LABEL } from './data.js';
+import { EMAIL, GITHUB, LINKEDIN, PHONE_LABEL } from './data.js';
 
 const experience = [
   {
@@ -8,12 +8,12 @@ const experience = [
     location: 'Bekasi, Indonesia',
     bullets: [
       'Lead a cross-functional Commerce Platform team of 5 Engineers and 2 QA across B2C and B2B commerce, driving structured 1:1s, direct feedback, performance gap identification, and measurable improvement plans.',
-      'Raised the technical hiring bar through structured candidate evaluation, onboarding, and explicit service ownership—reducing single-person dependency across core commerce modules.',
-      'Aligned roadmap execution and resolved cross-team dependencies across Product, Business, Marketing, Design, and QA to keep shared business targets on track.',
-      'Governed architecture, security, and technical-debt trade-offs—enforcing RBAC, JWT, OWASP-informed checks, and Redis caching guardrails without stalling delivery velocity.',
+      'Raise the technical hiring bar through structured candidate evaluation, onboarding, and explicit service ownership—reducing single-person dependency across core commerce modules.',
+      'Align roadmap execution and resolve cross-team dependencies across Product, Business, Marketing, Design, and QA to keep shared business targets on track.',
+      'Govern architecture, security, and technical-debt trade-offs—enforcing RBAC, JWT, OWASP-informed checks, and Redis caching guardrails without stalling delivery velocity.',
       'Enforce code review standards, API contract discipline, and CI/CD release gates—sustaining an 85% rollback-free release rate and 67% faster deployments (15 to 5 minutes).',
       'Tie observability (Grafana, New Relic, Microsoft Clarity, Google Chat alerts) to business outcomes, maintaining a 7-minute average MTTR and 80% fewer post-release Sev 2/3 defects to protect checkout and sales.',
-      'Drove AI-assisted engineering productivity by introducing an internal Mastra AI agent that converts technical documentation into setup guidance, expected outcomes, and pre-launch risk checks.',
+      'Drive AI-assisted engineering productivity by introducing an internal Mastra AI agent that converts technical documentation into setup guidance, expected outcomes, and pre-launch risk checks.',
     ],
   },
   {
