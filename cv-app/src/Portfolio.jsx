@@ -136,7 +136,7 @@ export default function Portfolio() {
           Print / Save PDF
         </button>
       </div>
-      <header className="border-t-[3px] border-black pt-5 pb-4">
+      <header className="flex items-center justify-between gap-6 border-t-[3px] border-black pt-5 pb-4">
         <div>
           <h1 className="font-sans text-[2.2rem] font-bold leading-none tracking-[-0.04em] sm:text-[2.7rem]">KRISTIAN HANDOKO WIJAYA</h1>
           <p className="mt-1 text-[1.02rem] font-bold leading-tight text-[#1684ef]">Software Engineering Manager <span className="text-[#555]">|</span> Retail Commerce <span className="text-[#555]">|</span> Platform Reliability</p>
@@ -147,6 +147,13 @@ export default function Portfolio() {
             <a href={GITHUB} target="_blank" rel="noreferrer">GitHub</a>
           </address>
         </div>
+        <img
+          src={`${import.meta.env.BASE_URL}photo/kristian-640.jpg`}
+          alt="Kristian Handoko Wijaya"
+          width="96"
+          height="96"
+          className="size-20 shrink-0 rounded-full border-2 border-[#e5e7eb] object-cover object-[center_top] sm:size-24 print:size-20"
+        />
       </header>
 
       <div className="grid gap-x-9 gap-y-0 md:grid-cols-[1.5fr_1fr] print:grid-cols-[1.5fr_1fr] print:gap-x-7">
