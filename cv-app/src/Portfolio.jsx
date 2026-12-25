@@ -1,31 +1,39 @@
-import { useEffect, useRef, useState } from 'react';
-import { EMAIL, LINKEDIN, PHONE_HREF, PHONE_LABEL } from './data.js';
+import { EMAIL, GITHUB, LINKEDIN, PHONE_HREF, PHONE_LABEL } from './data.js';
 
 const experience = [
   {
-    period: 'Aug 2026 — Present',
+    period: 'Jul 2026 — Present',
     title: 'Engineering Manager',
     company: 'PT Omni Digitama Internusa (Kawan Lama Internusa)',
     location: 'Bekasi, Indonesia',
     bullets: [
-      'Lead a cross-functional Commerce Platform team of 5 Engineers and 2 QA across B2B commerce, platform delivery and engineering quality.',
-      'Prioritise higher-value initiatives and manage timelines so critical user journeys remain on schedule.',
-      'Set review standards and delivery practices; built an AI-enabled internal tool that turns technical documentation into launch guidance and risk checks.',
+      'Lead a Commerce Platform team of 5 Engineers and 2 QA across B2C and B2B commerce, driving hiring, performance management, 1:1s and measurable growth plans.',
+      'Resolve cross-team dependencies and competing priorities across Product, Business, Marketing, Design and QA, balancing timeline, tech debt and system reliability.',
+      'Tie delivery and reliability metrics to business outcomes—minimising downtime, protecting checkout completion, and building an internal AI agent with Mastra AI for launch guidance and risk checks.',
     ],
   },
   {
-    period: '2022 — Jul 2026',
-    title: 'Tech Lead',
+    period: 'Feb 2025 — Jun 2026',
+    title: 'Frontend Engineering Lead',
     company: 'PT Omni Digitama Internusa (Kawan Lama Internusa)',
     location: 'Bekasi, Indonesia',
     bullets: [
-      'Led an all-full-stack team that grew from 4 Engineers and 2 Interns to 5 Engineers, then 4 Engineers.',
-      'Interviewed 3 developer candidates and led structured onboarding, from kickoff through full readiness.',
-      'Delivered multi-brand B2B commerce and cross-brand customer-account unification with analytics and performance checks.',
+      'Led frontend delivery across B2C and B2B commerce, including storefronts, checkout, CMS, marketing dashboards and cross-brand account unification (10M+ customers, 2% error rate in 2025 via Clarity).',
+      'Interviewed 3 developer candidates, mentored 6 Engineers and 5 Interns, and developed 4 Engineers to lead projects independently from 2025.',
     ],
   },
   {
-    period: '2019 — 2021',
+    period: 'Mar 2022 — Jan 2025',
+    title: 'Frontend Lead',
+    company: 'PT Omni Digitama Internusa (Kawan Lama Internusa)',
+    location: 'Bekasi, Indonesia',
+    bullets: [
+      'Led frontend delivery for multi-brand retail-commerce initiatives and partnered with Product, QA and platform teams on release readiness.',
+      'Mentored four Engineers who were promoted across 2024 and 2025.',
+    ],
+  },
+  {
+    period: 'Mar 2020 — Feb 2022',
     title: 'Frontend Engineer',
     company: 'PT Omni Digitama Internusa (Kawan Lama Internusa)',
     location: 'Bekasi, Indonesia',
@@ -34,7 +42,16 @@ const experience = [
     ],
   },
   {
-    period: '2018',
+    period: 'Mar 2019 — Feb 2020',
+    title: 'Frontend Developer',
+    company: 'PT Omni Digitama Internusa (Kawan Lama Internusa)',
+    location: 'Bekasi, Indonesia',
+    bullets: [
+      'Developed customer-facing retail-commerce features and supported product delivery with frontend implementation and QA collaboration.',
+    ],
+  },
+  {
+    period: 'Mar 2018 — Feb 2019',
     title: 'Frontend Developer Intern',
     company: 'PT Omni Digitama Internusa (Kawan Lama Internusa)',
     location: 'Bekasi, Indonesia',
@@ -45,112 +62,196 @@ const experience = [
 ];
 
 const skills = [
-  ['People leadership & growth', 'Interviewed 3 developer candidates; mentored 6 Engineers and 5 Interns across Tech Lead and Engineering Manager roles'],
-  ['Hard skills', 'Value-based prioritisation, capacity and timeline planning, dependency management, code review, QA, analytics and release readiness'],
-  ['Soft skills', 'Stakeholder alignment, clear communication, mentoring, technical feedback, delegation and ownership building'],
-  ['Technical context', 'Commerce platforms, React, React Native, Node.js / Express, cloud services and AI-enabled internal tooling'],
+  'Technical leadership', 'People & performance', 'Microservices', 'System design', 'API contracts', 'CI/CD', 'Observability',
+  'Stakeholder alignment', 'React', 'React Native', 'Node.js / Express', 'Redis', 'AWS', 'Mastra AI',
+];
+
+const projects = [
+  {
+    title: 'Cross-Brand Customer Unification',
+    detail: 'Unified accounts across Informa, Azko, Toys Kingdom and Ruparupa serving 10M+ users with a 2% error rate in 2025 (Microsoft Clarity).',
+  },
+  {
+    title: 'Internal AI Launch-Readiness Agent',
+    detail: 'Built with Mastra AI to turn technical documentation into setup guidance, expected outcomes and pre-launch risk checks.',
+  },
+  {
+    title: 'Self-Serve Campaign CMS',
+    detail: 'Co-owned self-serve tooling for campaign pages, banners, reusable blocks and pop-ups, accelerating marketing launches.',
+  },
+];
+
+const achievements = [
+  {
+    title: 'Platform Scale',
+    metric: '10M+',
+    text: 'Customers unified across 4 retail brands, maintaining a 2% error rate in 2025.',
+  },
+  {
+    title: 'Engineering Delivery',
+    metric: '125',
+    text: 'Projects delivered across commerce platforms, supported by an 85% release-success rate.',
+  },
+  {
+    title: 'Platform Reliability',
+    metric: '80%',
+    text: 'Reduction in post-release Sev 2/3 defects, with a 7-minute average MTTR.',
+  },
+  {
+    title: 'People Leadership',
+    metric: '4 + 4',
+    text: 'Engineers promoted and 4 developed to independently lead projects since 2025.',
+  },
+];
+
+const languages = [
+  { name: 'Indonesian', level: 'Native', score: 5 },
+  { name: 'English', level: 'Intermediate', score: 3 },
+];
+
+const courses = [
+  { title: 'Generative AI Discovery', issuer: 'Google Cloud · Jul 2024' },
+  { title: 'AWS Cloud Financial Management for Builders', issuer: 'AWS · Nov 2023' },
+  { title: 'Architecting on AWS', issuer: 'AWS · Nov 2023' },
+  { title: 'AWS Technical Essentials', issuer: 'AWS · Oct 2023' },
+  { title: 'Modern Architecture on AWS Cloud', issuer: 'AWS · Sep 2022' },
+  { title: 'Speaker — BINUS Virtual Job Expo 35', issuer: 'BINUS University · Dec 2020' },
 ];
 
 export default function Portfolio() {
   return (
-    <main className="portfolio-page mx-auto max-w-[900px] bg-white px-6 py-10 text-[13px] leading-[1.42] text-[#1d1d1b] sm:px-12 sm:py-14 print:max-w-none print:px-0 print:py-0">
-      <header className="relative border-b-2 border-[#232323] pb-5 text-center sm:pr-32">
+    <main className="portfolio-page mx-auto max-w-[900px] bg-white px-6 py-9 text-[13px] leading-[1.35] text-[#1d1d1b] sm:px-10 sm:py-10 print:max-w-none print:px-0 print:py-0">
+      <div className="mb-5 flex items-center justify-between gap-3 print:hidden">
+        <a
+          href="./"
+          className="inline-flex items-center gap-1.5 rounded-full border border-[#d6d6d6] px-3.5 py-1.5 text-xs font-semibold text-[#333] no-underline hover:border-[#1684ef] hover:text-[#1684ef]"
+        >
+          ← Back to CV
+        </a>
+        <button
+          type="button"
+          onClick={() => window.print()}
+          className="cursor-pointer rounded-full bg-[#1684ef] px-4 py-1.5 text-xs font-semibold text-white hover:bg-[#126dc6]"
+        >
+          Print / Save PDF
+        </button>
+      </div>
+      <header className="border-t-[3px] border-black pt-5 pb-4">
         <div>
-          <h1 className="font-display text-[2rem] font-semibold leading-tight tracking-tight sm:text-[2.35rem]">Kristian Handoko Wijaya</h1>
-          <p className="mt-1 font-semibold tracking-[0.12em] text-[#444]">ENGINEERING MANAGER · COMMERCE PLATFORM</p>
-          <address className="mt-3 not-italic text-[#333]">
+          <h1 className="font-sans text-[2.2rem] font-bold leading-none tracking-[-0.04em] sm:text-[2.7rem]">KRISTIAN HANDOKO WIJAYA</h1>
+          <p className="mt-1 text-[1.02rem] font-bold leading-tight text-[#1684ef]">Software Engineering Manager <span className="text-[#555]">|</span> Retail Commerce <span className="text-[#555]">|</span> Platform Reliability</p>
+          <address className="mt-2 flex flex-wrap gap-x-2 gap-y-1 not-italic text-[0.78rem] font-medium text-[#444]">
             Bekasi, Indonesia <span aria-hidden="true">·</span> <a href={PHONE_HREF}>{PHONE_LABEL}</a> <span aria-hidden="true">·</span>{' '}
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a> <span aria-hidden="true">·</span>{' '}
-            <a href={LINKEDIN} target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href={LINKEDIN} target="_blank" rel="noreferrer">LinkedIn</a> <span aria-hidden="true">·</span>{' '}
+            <a href={GITHUB} target="_blank" rel="noreferrer">GitHub</a>
           </address>
-        </div>
-        <div className="mx-auto mt-4 sm:absolute sm:top-0 sm:right-0 sm:mt-0">
-          <PortfolioPhoto />
         </div>
       </header>
 
-      <PortfolioSection label="Profile">
-        <p className="max-w-[78ch]">
-          Engineering Manager with 8 years in multi-brand retail technology, progressing from Frontend Intern to Tech Lead and Engineering Manager. Leads a 7-person Engineering and QA team across B2B commerce, platform delivery, people growth and release quality.
-        </p>
-      </PortfolioSection>
+      <div className="grid gap-x-9 gap-y-0 md:grid-cols-[1.5fr_1fr] print:grid-cols-[1.5fr_1fr] print:gap-x-7">
+        <div>
+          <ResumeSection label="Summary">
+            <p>Software Engineering Manager with 8 years in multi-brand retail technology, progressing from Frontend Intern to Engineering Manager. Lead a 7-person Engineering and QA team across B2C and B2B commerce, microservices delivery, platform reliability and engineering quality.</p>
+          </ResumeSection>
 
-      <PortfolioSection label="Experience">
-        <div className="space-y-6 print:space-y-3">
+          <ResumeSection label="Experience">
+            <div className="space-y-4 print:space-y-3">
           {experience.map((role) => (
-            <article key={`${role.period}-${role.title}`} className="grid gap-1 sm:grid-cols-[150px_1fr] sm:gap-5 print:break-inside-avoid">
-              <p className="font-semibold text-[#4b4b4b]">{role.period}</p>
+            <article key={`${role.period}-${role.title}`} className="border-b border-dashed border-[#c9c9c9] pb-3 last:border-b-0 print:break-inside-avoid">
               <div>
-                <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
-                  <h2 className="font-display text-[1.25rem] font-semibold leading-tight">{role.title}</h2>
-                  <p className="text-xs text-[#555]">{role.location}</p>
-                </div>
-                <p className="mb-1.5 italic text-[#454545]">{role.company}</p>
-                <ul className="list-disc space-y-0.5 pl-4 marker:text-[#555]">
+                <h2 className="text-[1.07rem] font-medium leading-tight">{role.title}</h2>
+                <p className="mt-0.5 text-[0.78rem] font-bold text-[#1684ef]">{role.company}</p>
+                <p className="mb-1.5 text-[0.72rem] text-[#555]">{role.period} <span aria-hidden="true">·</span> {role.location}</p>
+                <ul className="list-disc space-y-0.5 pl-4 marker:text-[#444]">
                   {role.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}
                 </ul>
               </div>
             </article>
           ))}
-        </div>
-      </PortfolioSection>
-
-      <PortfolioSection label="Education">
-        <div className="grid gap-1 sm:grid-cols-[150px_1fr] sm:gap-5 print:break-inside-avoid">
-          <p className="font-semibold text-[#4b4b4b]">2019 — 2024</p>
-          <div>
-            <h2 className="font-display text-[1.2rem] font-semibold leading-tight">Bina Nusantara (BINUS) University</h2>
-            <p>Master of Informatics (2024) · Bachelor of Informatics (2019)</p>
-          </div>
-        </div>
-      </PortfolioSection>
-
-      <PortfolioSection label="Core capabilities">
-        <dl className="grid gap-x-6 gap-y-2 sm:grid-cols-[150px_1fr]">
-          {skills.map(([term, description]) => (
-            <div key={term} className="contents">
-              <dt className="font-bold uppercase tracking-[0.08em] text-[#414141]">{term}</dt>
-              <dd>{description}</dd>
             </div>
-          ))}
-        </dl>
-      </PortfolioSection>
+          </ResumeSection>
+
+          <ResumeSection label="Education">
+            <h2 className="text-[1.05rem] font-medium leading-tight">Bina Nusantara (BINUS) University</h2>
+            <p className="mt-1 font-bold text-[#1684ef]">Master of Informatics · 2024</p>
+            <p>Bachelor of Informatics · 2019</p>
+          </ResumeSection>
+
+          <ResumeSection label="Skills">
+            <ul className="flex list-none flex-wrap gap-x-3 gap-y-2 p-0">
+              {skills.map((skill) => <li key={skill} className="border-b border-[#bbb] pb-0.5 font-semibold">{skill}</li>)}
+            </ul>
+          </ResumeSection>
+        </div>
+
+        <aside>
+          <ResumeSection label="Projects">
+            <ul className="space-y-2.5">
+              {projects.map((p) => (
+                <li key={p.title} className="border-b border-dashed border-[#c9c9c9] pb-2.5 last:border-b-0 print:break-inside-avoid">
+                  <strong className="block text-[#1684ef]">{p.title}</strong>
+                  <span>{p.detail}</span>
+                </li>
+              ))}
+            </ul>
+          </ResumeSection>
+
+          <ResumeSection label="Key achievements">
+            <ul className="space-y-2.5">
+              {achievements.map((item) => (
+                <li key={item.title} className="border-b border-dashed border-[#c9c9c9] pb-2.5 last:border-b-0 print:break-inside-avoid">
+                  <div className="flex items-baseline justify-between gap-2">
+                    <strong className="font-semibold text-[#1d1d1b]">{item.title}</strong>
+                    <strong className="text-[1.15rem] leading-none text-[#1684ef]">{item.metric}</strong>
+                  </div>
+                  <p className="mt-0.5 text-[#333]">{item.text}</p>
+                </li>
+              ))}
+            </ul>
+          </ResumeSection>
+
+          <ResumeSection label="Languages">
+            <ul className="space-y-2">
+              {languages.map((lang) => (
+                <li key={lang.name} className="flex items-center justify-between gap-2">
+                  <div>
+                    <strong className="block leading-tight">{lang.name}</strong>
+                    <span className="text-[0.75rem] text-[#555]">{lang.level}</span>
+                  </div>
+                  <div className="flex gap-1" aria-label={`${lang.name} proficiency ${lang.score} of 5`}>
+                    {[1, 2, 3, 4, 5].map((dot) => (
+                      <span
+                        key={dot}
+                        className={`inline-block size-2.5 rounded-full ${dot <= lang.score ? 'bg-[#1684ef]' : 'bg-[#dcdcdc]'}`}
+                      />
+                    ))}
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </ResumeSection>
+
+          <ResumeSection label="Training & courses">
+            <ul className="space-y-2">
+              {courses.map((c) => (
+                <li key={c.title} className="border-b border-dashed border-[#c9c9c9] pb-2 last:border-b-0 print:break-inside-avoid">
+                  <strong className="block leading-snug text-[#1684ef]">{c.title}</strong>
+                  <span className="text-[0.75rem] text-[#555]">{c.issuer}</span>
+                </li>
+              ))}
+            </ul>
+          </ResumeSection>
+        </aside>
+      </div>
     </main>
   );
 }
 
-function PortfolioPhoto() {
-  const [failed, setFailed] = useState(false);
-  const image = useRef(null);
-
-  useEffect(() => {
-    if (image.current?.complete && image.current.naturalWidth === 0) setFailed(true);
-  }, []);
-
+function ResumeSection({ label, children }) {
   return (
-    <div className="relative h-[132px] w-[104px] overflow-hidden border border-[#3d3d3d] bg-[#f2f2ef] print:h-[120px] print:w-[94px]" aria-label="Portrait of Kristian Handoko Wijaya">
-      {!failed && (
-        <img
-          src={`${import.meta.env.BASE_URL}photo/kristian-640.jpg`}
-          alt="Portrait of Kristian Handoko Wijaya"
-          ref={image}
-          width="208"
-          height="264"
-          onError={() => setFailed(true)}
-          className="size-full object-cover object-[center_top]"
-        />
-      )}
-      {failed && (
-        <span className="flex size-full items-center justify-center font-display text-3xl font-semibold tracking-tight text-[#444]" aria-hidden="true">KH</span>
-      )}
-    </div>
-  );
-}
-
-function PortfolioSection({ label, children }) {
-  return (
-    <section className="border-b border-[#3d3d3d] py-6 last:border-b-0 print:py-4">
-      <h2 className="mb-4 font-serif text-[0.85rem] font-bold uppercase tracking-[0.18em]">{label}</h2>
+    <section className="pt-5 pb-1 print:pt-3">
+      <h2 className="mb-2 border-b-[3px] border-black pb-1 text-[1.15rem] font-bold uppercase leading-none tracking-[-0.02em]">{label}</h2>
       {children}
     </section>
   );

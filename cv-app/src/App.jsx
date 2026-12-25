@@ -1,9 +1,9 @@
 import Hero from './components/Hero.jsx';
 import {
-  BulletList, Card, Eyebrow, Section, SectionHead, TermList, Timeline, TimelineItem,
+  BulletList, Card, Section, SectionHead, Timeline, TimelineItem,
 } from './components/ui.jsx';
 import {
-  cases, education, experience, hardSkills, managementFocus, nav, scope, snapshot, softSkills,
+  cases, courses, education, engineeringPillars, experience, managementFocus, nav, scope, snapshot,
 } from './data.js';
 
 const h3 = 'mb-3 font-display text-xl font-semibold leading-snug';
@@ -30,8 +30,10 @@ export default function App() {
       <main id="top" className="mx-auto max-w-[1040px] px-5">
         <Hero />
 
-        <Section id="snapshot">
-          <div className="grid grid-cols-1 gap-4 min-[421px]:grid-cols-2 lg:grid-cols-4">
+        <Section id="impact">
+          <SectionHead eyebrow="Selected impact" title="Delivery outcomes that compound"
+            lede="Software engineering leadership across multi-brand commerce, platform quality and team delivery." />
+          <div className="grid grid-cols-1 gap-4 min-[421px]:grid-cols-2 lg:grid-cols-4 print:grid-cols-4">
             {snapshot.map(([big, small]) => (
               <Card key={big}>
                 <strong className="block font-display text-[1.7rem] font-medium leading-tight text-accent">{big}</strong>
@@ -41,27 +43,10 @@ export default function App() {
           </div>
         </Section>
 
-        <Section id="management">
-          <SectionHead
-            eyebrow="Engineering Manager"
-            title="How I help a team deliver"
-            lede="A practical operating system for people growth, delivery health, business alignment and engineering quality."
-          />
-          <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
-            {managementFocus.map((item) => (
-              <Card as="article" key={item.title}>
-                <p className="mb-2.5 text-xs font-bold uppercase tracking-[0.12em] text-accent">{item.eyebrow}</p>
-                <h3 className={h3}>{item.title}</h3>
-                <p className="text-[15px]">{item.text}</p>
-              </Card>
-            ))}
-          </div>
-        </Section>
-
         <Section id="cases">
-          <SectionHead eyebrow="Selected impact" title="High-impact delivery"
-            lede="Three programs that show the breadth of my work across commerce, platforms and internal tools." />
-          <div className="grid gap-4 md:grid-cols-3">
+          <SectionHead eyebrow="Selected programs" title="Complex commerce, made operable"
+            lede="Programs where product scope, technical boundaries and operational workflows had to work together." />
+          <div className="grid gap-4 md:grid-cols-3 print:grid-cols-3">
             {cases.map((c) => (
               <Card as="article" key={c.title}>
                 <h3 className={h3}>{c.title}</h3>
@@ -71,12 +56,31 @@ export default function App() {
           </div>
         </Section>
 
-        <Section id="skillset">
-          <SectionHead eyebrow="Engineering Manager skillset" title="Hard skills and soft skills, as mechanisms"
-            lede="The practical systems and people skills I use to help a team deliver well." />
-          <div className="grid gap-4 md:grid-cols-2">
-            <Card><h3 className={eyebrowH}>Hard skills</h3><TermList items={hardSkills} /></Card>
-            <Card><h3 className={eyebrowH}>Soft skills</h3><TermList items={softSkills} /></Card>
+        <Section id="architecture">
+          <SectionHead eyebrow="Software engineering management" title="The systems behind dependable delivery"
+            lede="Architecture, release engineering, observability and security practices that make teams more effective over time." />
+          <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4 print:grid-cols-2">
+            {engineeringPillars.map((item) => (
+              <Card as="article" key={item.title}>
+                <p className="mb-2.5 text-xs font-bold uppercase tracking-[0.12em] text-accent">{item.eyebrow}</p>
+                <h3 className={h3}>{item.title}</h3>
+                <p className="text-[15px]">{item.text}</p>
+              </Card>
+            ))}
+          </div>
+        </Section>
+
+        <Section id="management">
+          <SectionHead eyebrow="Engineering leadership" title="How I help a team deliver"
+            lede="A practical operating system for people growth, delivery health, business alignment and engineering quality." />
+          <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4 print:grid-cols-2">
+            {managementFocus.map((item) => (
+              <Card as="article" key={item.title}>
+                <p className="mb-2.5 text-xs font-bold uppercase tracking-[0.12em] text-accent">{item.eyebrow}</p>
+                <h3 className={h3}>{item.title}</h3>
+                <p className="text-[15px]">{item.text}</p>
+              </Card>
+            ))}
           </div>
         </Section>
 
@@ -100,7 +104,7 @@ export default function App() {
         <Section id="scope">
           <SectionHead eyebrow="Technical scope" title="Tools I have worked with"
             lede="Grouped by area, with no ratings. The experience section shows where each was used." />
-          <div className="grid gap-4 lg:grid-cols-3">
+          <div className="grid gap-4 lg:grid-cols-3 print:grid-cols-3">
             {scope.map(([group, tags]) => (
               <Card key={group}>
                 <h3 className={eyebrowH}>{group}</h3>
@@ -115,7 +119,7 @@ export default function App() {
         </Section>
 
         <Section id="education">
-          <SectionHead eyebrow="Education" title="Bina Nusantara (BINUS) University" />
+          <SectionHead eyebrow="Education & Training" title="Bina Nusantara (BINUS) University" />
           <div className="mt-5">
             <Timeline>
               {education.map(([year, degree]) => (
@@ -128,6 +132,18 @@ export default function App() {
                 </TimelineItem>
               ))}
             </Timeline>
+          </div>
+          <div className="mt-8">
+            <p className={eyebrowH}>Training, Courses &amp; Speaking</p>
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 print:grid-cols-3">
+              {courses.map(([when, title, issuer]) => (
+                <Card key={title} className="py-4">
+                  <p className="text-[12px] font-bold tracking-wide text-accent">{when}</p>
+                  <h3 className="mt-0.5 font-display text-[1.02rem] font-semibold leading-snug">{title}</h3>
+                  <p className="mt-1 text-xs text-muted">{issuer}</p>
+                </Card>
+              ))}
+            </div>
           </div>
         </Section>
       </main>
