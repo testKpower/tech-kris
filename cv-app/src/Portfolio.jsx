@@ -22,7 +22,8 @@ const experience = [
     company: 'PT Omni Digitama Internusa (Kawan Lama Internusa)',
     location: 'Bekasi, Indonesia',
     bullets: [
-      'Led frontend delivery across B2C and B2B commerce, including storefronts, checkout, CMS, marketing dashboards and cross-brand account unification (10M+ customers, 2% error rate in 2025 via Clarity).',
+      'Defined frontend architecture direction—evaluating Micro Frontend vs. Modular Monolith patterns, component architecture standards, and state management strategy across B2C and B2B commerce.',
+      'Owned web performance (Google Core Web Vitals), frontend security, observability standards, and technical-debt reduction across storefronts, checkout, CMS, marketing dashboards, and cross-brand account unification (10M+ customers, 2% error rate in 2025 via Clarity).',
       'Interviewed 3 developer candidates, mentored 6 Engineers and 5 Interns, and developed 4 Engineers to lead projects independently from 2025.',
     ],
   },
@@ -32,8 +33,9 @@ const experience = [
     company: 'PT Omni Digitama Internusa (Kawan Lama Internusa)',
     location: 'Bekasi, Indonesia',
     bullets: [
-      'Led frontend delivery for multi-brand retail-commerce initiatives and partnered with Product, QA and platform teams on release readiness.',
-      'Mentored four Engineers who were promoted across 2024 and 2025.',
+      'Managed workload distribution and delivery timelines for 6 developers across multi-brand retail-commerce and event-page initiatives.',
+      'Ensured reliable Express.js API integrations, UI implementation quality, and release readiness in close coordination with Product and QA.',
+      'Mentored 4 Engineers who were promoted across 2024 and 2025.',
     ],
   },
   {
