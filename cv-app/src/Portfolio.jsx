@@ -65,6 +65,14 @@ const projects = [
     title: 'Self-Serve Campaign CMS',
     detail: 'Co-owned a management dashboard for campaign pages, banners, blocks and pop-ups—cutting launch time from 1 day (manual dev) to 10 minutes across 4,122 pages.',
   },
+  {
+    title: 'Multi-Brand B2C & B2B Commerce Platform',
+    detail: 'Led delivery across storefronts, authentication, payment terms, checkout and marketing dashboards—improving transaction reliability and supporting sales achievement.',
+  },
+  {
+    title: 'CI/CD & Observability Modernisation',
+    detail: 'Automated release pipelines (15 to 5 minutes) and unified monitoring with Grafana, New Relic, Clarity and Google Chat alerts, cutting Sev 2/3 defects by 80% with 7-min MTTR.',
+  },
 ];
 
 const achievements = [
