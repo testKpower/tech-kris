@@ -79,6 +79,11 @@ const achievements = [
     text: 'Projects delivered across commerce platforms, supported by an 85% release-success rate.',
   },
   {
+    title: 'Release Velocity',
+    metric: '67%',
+    text: 'Faster deployment via CI/CD automation, cutting release time from 15 minutes manually to 5 minutes.',
+  },
+  {
     title: 'Platform Reliability',
     metric: '80%',
     text: 'Reduction in post-release Sev 2/3 defects, with a 7-minute average MTTR.',
