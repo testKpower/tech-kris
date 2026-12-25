@@ -160,7 +160,9 @@ export default function Portfolio() {
       <div className="grid grid-cols-[1.5fr_1fr] gap-x-9 gap-y-0 print:gap-x-7">
         <div>
           <ResumeSection label="Summary">
-            <p>Software Engineering Manager with 8 years in multi-brand retail technology, progressing from Frontend Intern to Engineering Manager. Lead a 7-person Engineering and QA team across B2C and B2B commerce, microservices delivery, platform reliability and engineering quality.</p>
+            <p>
+              Software Engineering Manager with 8 years of progressive experience in multi-brand retail technology at PT Omni Digitama Internusa (Kawan Lama Internusa), growing from Frontend Intern to Engineering Manager. Currently lead a cross-functional team of 5 Engineers and 2 QA delivering B2C and B2B commerce platforms serving 10M+ unified customers across Informa, Azko, Toys Kingdom, and Ruparupa. Combine hands-on architecture judgment (microservices, API contracts, Redis, AWS, observability, and Mastra AI tooling) with structured people management, hiring, and cross-team alignment—consistently tying engineering reliability and delivery speed (85% rollback-free releases, 7-minute MTTR, 80% fewer Sev 2/3 defects) to measurable business outcomes.
+            </p>
           </ResumeSection>
 
           <ResumeSection label="Experience">
