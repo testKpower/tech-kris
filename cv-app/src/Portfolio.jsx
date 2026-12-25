@@ -63,7 +63,7 @@ const projects = [
   },
   {
     title: 'Self-Serve Campaign CMS',
-    detail: 'Co-owned self-serve tooling for campaign pages, banners, reusable blocks and pop-ups, accelerating marketing launches.',
+    detail: 'Co-owned a management dashboard for campaign pages, banners, blocks and pop-ups—cutting launch time from 1 day (manual dev) to 10 minutes across 4,122 pages.',
   },
 ];
 
@@ -87,6 +87,11 @@ const achievements = [
     title: 'Platform Reliability',
     metric: '80%',
     text: 'Reduction in post-release Sev 2/3 defects, with a 7-minute average MTTR.',
+  },
+  {
+    title: 'Campaign Agility',
+    metric: '1d → 10m',
+    text: 'Cut campaign page launches from 1 day (manual dev) to 10 minutes via a self-serve CMS dashboard powering 4,122 pages.',
   },
   {
     title: 'People Leadership',

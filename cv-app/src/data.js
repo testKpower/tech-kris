@@ -54,7 +54,7 @@ export const cases = [
   },
   {
     title: 'Self-serve campaign CMS',
-    impact: 'Co-owned self-serve tools for campaign pages, banners, CMS blocks and pop-ups, enabling marketing teams to launch campaigns faster without waiting on engineering.',
+    impact: 'Co-owned a self-serve management dashboard for campaign pages, banners, CMS blocks and pop-ups—cutting launch time from 1 day (manual dev) to 10 minutes across 4,122 pages.',
   },
 ];
 
