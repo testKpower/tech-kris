@@ -58,10 +58,6 @@ const projects = [
     detail: 'Unified accounts across Informa, Azko, Toys Kingdom and Ruparupa serving 10M+ users with a 2% error rate in 2025 (Microsoft Clarity).',
   },
   {
-    title: 'Internal AI Launch-Readiness Agent',
-    detail: 'Built with Mastra AI to turn technical documentation into setup guidance, expected outcomes and pre-launch risk checks.',
-  },
-  {
     title: 'Self-Serve Campaign CMS',
     detail: 'Co-owned a management dashboard for campaign pages, banners, blocks and pop-ups—cutting launch time from 1 day (manual dev) to 10 minutes across 4,122 pages.',
   },
@@ -90,11 +86,6 @@ const achievements = [
     title: 'Release Velocity',
     metric: '67%',
     text: 'Faster deployment via CI/CD automation, cutting release time from 15 minutes manually to 5 minutes.',
-  },
-  {
-    title: 'Platform Reliability',
-    metric: '80%',
-    text: 'Reduction in post-release Sev 2/3 defects, with a 7-minute average MTTR.',
   },
   {
     title: 'Campaign Agility',
