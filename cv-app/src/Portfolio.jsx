@@ -120,7 +120,8 @@ const courses = [
 
 export default function Portfolio() {
   return (
-    <main className="portfolio-page mx-auto max-w-[900px] bg-white px-6 py-9 text-[13px] leading-[1.35] text-[#1d1d1b] sm:px-10 sm:py-10 print:max-w-none print:px-0 print:py-0">
+    <div className="overflow-x-auto bg-white print:overflow-visible">
+    <main className="portfolio-page mx-auto min-w-[760px] max-w-[900px] bg-white px-10 py-10 text-[13px] leading-[1.35] text-[#1d1d1b] print:min-w-0 print:max-w-none print:px-0 print:py-0">
       <div className="mb-5 flex items-center justify-between gap-3 print:hidden">
         <a
           href="./"
@@ -156,7 +157,7 @@ export default function Portfolio() {
         />
       </header>
 
-      <div className="grid gap-x-9 gap-y-0 md:grid-cols-[1.5fr_1fr] print:grid-cols-[1.5fr_1fr] print:gap-x-7">
+      <div className="grid grid-cols-[1.5fr_1fr] gap-x-9 gap-y-0 print:gap-x-7">
         <div>
           <ResumeSection label="Summary">
             <p>Software Engineering Manager with 8 years in multi-brand retail technology, progressing from Frontend Intern to Engineering Manager. Lead a 7-person Engineering and QA team across B2C and B2B commerce, microservices delivery, platform reliability and engineering quality.</p>
@@ -252,6 +253,7 @@ export default function Portfolio() {
         </aside>
       </div>
     </main>
+    </div>
   );
 }
 
