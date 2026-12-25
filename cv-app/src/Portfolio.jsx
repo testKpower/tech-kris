@@ -29,13 +29,30 @@ const experience = [
     ],
   },
   {
-    period: 'Mar 2019 — Feb 2022',
+    period: 'Mar 2020 — Feb 2022',
     title: 'Frontend Engineer',
     company: 'PT Omni Digitama Internusa (Kawan Lama Internusa)',
     location: 'Bekasi, Indonesia',
     bullets: [
       'Co-owned a self-serve campaign CMS and built mobile product-detail experiences in React Native.',
-      'Developed customer-facing retail-commerce features and collaborated with QA on release delivery.',
+    ],
+  },
+  {
+    period: 'Mar 2019 — Feb 2020',
+    title: 'Frontend Developer',
+    company: 'PT Omni Digitama Internusa (Kawan Lama Internusa)',
+    location: 'Bekasi, Indonesia',
+    bullets: [
+      'Developed customer-facing retail-commerce features and supported product delivery with frontend implementation and QA collaboration.',
+    ],
+  },
+  {
+    period: 'Mar 2018 — Feb 2019',
+    title: 'Frontend Developer Intern',
+    company: 'PT Omni Digitama Internusa (Kawan Lama Internusa)',
+    location: 'Bekasi, Indonesia',
+    bullets: [
+      'Resolved production issues in e-commerce product-detail flows and built responsive order-management interfaces.',
     ],
   },
 ];
