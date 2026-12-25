@@ -142,10 +142,10 @@ export default function Portfolio() {
           <h1 className="font-sans text-[2.2rem] font-bold leading-none tracking-[-0.04em] sm:text-[2.7rem]">KRISTIAN HANDOKO WIJAYA</h1>
           <p className="mt-1 text-[1.02rem] font-bold leading-tight text-[#1684ef]">Software Engineering Manager <span className="text-[#555]">|</span> Retail Commerce <span className="text-[#555]">|</span> Platform Reliability</p>
           <address className="mt-2 flex flex-wrap gap-x-2 gap-y-1 not-italic text-[0.78rem] font-medium text-[#444]">
-            Bekasi, Indonesia <span aria-hidden="true">·</span> <a href={PHONE_HREF}>{PHONE_LABEL}</a> <span aria-hidden="true">·</span>{' '}
-            <a href={`mailto:${EMAIL}`}>{EMAIL}</a> <span aria-hidden="true">·</span>{' '}
-            <a href={LINKEDIN} target="_blank" rel="noreferrer">LinkedIn</a> <span aria-hidden="true">·</span>{' '}
-            <a href={GITHUB} target="_blank" rel="noreferrer">GitHub</a>
+            Bekasi, Indonesia <span aria-hidden="true">·</span> {PHONE_LABEL} <span aria-hidden="true">·</span>{' '}
+            {EMAIL} <span aria-hidden="true">·</span>{' '}
+            <span>{LINKEDIN.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}</span> <span aria-hidden="true">·</span>{' '}
+            <span>{GITHUB.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}</span>
           </address>
         </div>
         <img
