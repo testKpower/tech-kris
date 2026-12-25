@@ -67,9 +67,12 @@ const experience = [
   },
 ];
 
-const hardSkills = [
-  'Microservices', 'System design', 'API contracts', 'CI/CD', 'Observability', 'Core Web Vitals',
-  'React', 'React Native', 'Node.js / Express', 'Redis', 'AWS', 'Mastra AI',
+const hardSkillGroups = [
+  ['Architecture & Stack', 'Microservices, Modular Monolith, System Design, REST/GraphQL APIs, SOLID, React, React Native, Node.js/Express, Redis, Mastra AI'],
+  ['DevOps & Reliability', 'CI/CD, AWS, Docker/Kubernetes, Observability, Incident Management, SLA/SLO/SLI'],
+  ['Security', 'OWASP, Secure SDLC, OAuth2/JWT/RBAC, Vulnerability & Data Protection'],
+  ['Engineering Management', 'Agile/Scrum, Capacity Planning, Technical Debt, Budget & Vendor Management'],
+  ['Data & Metrics', 'DORA Metrics, MTTR, Change Failure Rate, Deployment Frequency, Lead Time, Error-free Sessions'],
 ];
 
 const softSkills = [
@@ -200,11 +203,16 @@ export default function Portfolio() {
           </ResumeSection>
 
           <ResumeSection label="Skills">
-            <div className="grid grid-cols-2 gap-6">
+            <div className="grid grid-cols-[1.4fr_1fr] gap-6">
               <div>
                 <h3 className="mb-2 text-[0.75rem] font-bold uppercase tracking-wider text-[#1684ef]">Hard Skills</h3>
-                <ul className="flex list-none flex-wrap gap-x-3 gap-y-1.5 p-0">
-                  {hardSkills.map((skill) => <li key={skill} className="border-b border-[#bbb] pb-0.5 font-semibold">{skill}</li>)}
+                <ul className="space-y-1.5 p-0 list-none">
+                  {hardSkillGroups.map(([group, items]) => (
+                    <li key={group} className="leading-snug">
+                      <strong className="text-[#1d1d1b]">{group}:</strong>{' '}
+                      <span className="text-[#444]">{items}</span>
+                    </li>
+                  ))}
                 </ul>
               </div>
               <div>
