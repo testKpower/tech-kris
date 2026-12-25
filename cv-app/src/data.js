@@ -119,6 +119,7 @@ export const experience = [
       'Owned web performance (Google Core Web Vitals), frontend security, observability standards, and technical-debt reduction across storefronts, checkout, CMS, marketing dashboards, and cross-brand account unification (10M+ customers, 2% error rate in 2025 via Clarity).',
       'Managed workload distribution and delivery timelines for 6 frontend developers across multi-brand retail-commerce and event-page initiatives.',
       'Ensured reliable Express.js API integrations, UI implementation quality, and release readiness in close coordination with Product and QA.',
+      'Interviewed 3 developer candidates, mentored 6 Engineers and 5 Interns—with 4 Engineers promoted across 2024–2025 and 4 developed to lead projects independently since 2025.',
     ],
   },
   {

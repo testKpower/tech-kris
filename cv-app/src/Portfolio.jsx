@@ -25,6 +25,7 @@ const experience = [
       'Defined frontend architecture direction—evaluating Micro Frontend vs. Modular Monolith patterns, component architecture standards, and state management strategy across B2C and B2B commerce.',
       'Owned web performance (Google Core Web Vitals), frontend security, observability, and technical-debt reduction across storefronts, checkout, CMS, marketing dashboards, and cross-brand account unification (10M+ customers, 2% error rate in 2025 via Clarity).',
       'Managed workload distribution, Express.js API integrations, UI quality, and release readiness for 6 frontend developers across retail-commerce and event-page initiatives in close coordination with Product and QA.',
+      'Interviewed 3 developer candidates, mentored 6 Engineers and 5 Interns—with 4 Engineers promoted across 2024–2025 and 4 developed to lead projects independently since 2025.',
     ],
   },
   {
@@ -173,7 +174,10 @@ export default function Portfolio() {
           <ResumeSection label="Experience">
             <div className="space-y-4 print:space-y-3">
           {experience.map((role) => (
-            <article key={`${role.period}-${role.title}`} className="border-b border-dashed border-[#c9c9c9] pb-3 last:border-b-0 print:break-inside-avoid">
+            <article
+              key={`${role.period}-${role.title}`}
+              className={`border-b border-dashed border-[#c9c9c9] pb-3 last:border-b-0 ${role.title === 'Frontend Engineering Lead' ? '' : 'print:break-inside-avoid'}`}
+            >
               <div>
                 <h2 className="text-[1.07rem] font-medium leading-tight">{role.title}</h2>
                 <p className="mt-0.5 text-[0.78rem] font-bold text-[#1684ef]">{role.company}</p>
