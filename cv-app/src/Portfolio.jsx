@@ -68,17 +68,15 @@ const experience = [
 ];
 
 const hardSkillGroups = [
-  ['Architecture & Code', 'Microservices, Monolith, Event-Driven, System Design, REST/GraphQL/API Gateway, SQL/NoSQL, SOLID, Distributed Systems, JavaScript, Python, Go, Java, Rust, React, React Native, Node.js, Redis, Mastra AI'],
-  ['DevOps & Reliability', 'CI/CD, AWS, Docker/Kubernetes, Observability, Incident Management, SLA/SLO/SLI'],
-  ['Security', 'OWASP, Secure SDLC, Vulnerability Management, OAuth2/JWT/RBAC, Security Incident Response, Data Protection'],
-  ['Engineering Management', 'Project Management, Scrum, Resource Planning, Technical Debt, Engineering Metrics, Budget & Vendor Management'],
-  ['Data & Metrics', 'DORA Metrics, MTTR, Change Failure Rate, Deployment Frequency, Lead Time, Error-free Sessions, SLA Compliance'],
+  ['Engineering Management', 'Project & Delivery Management, Scrum, Resource & Capacity Planning, Technical Debt, Budget & Vendor Management'],
+  ['Data & Metrics', 'DORA Metrics, MTTR, Change Failure Rate, Deployment Frequency, Lead Time, SLA Compliance, Error-free Sessions'],
+  ['Architecture & Governance', 'Microservices, Modular Monolith, System Design, API Gateway/REST, Distributed Systems, Mastra AI'],
+  ['Reliability, DevOps & Security', 'CI/CD, AWS, Observability, Incident Management, SLA/SLO/SLI, OWASP, OAuth2/JWT/RBAC, Secure SDLC'],
 ];
 
 const softSkills = [
-  'Leadership', 'Communication', 'Decision Making', 'Problem Solving',
-  'Conflict Resolution', 'Critical Thinking', 'Strategic Thinking', 'Emotional Intelligence',
-  'Delegation', 'Coaching & Mentoring', 'Negotiation', 'Adaptability',
+  'Leadership', 'Strategic Thinking', 'Decision Making', 'Stakeholder Negotiation',
+  'Delegation', 'Coaching & Mentoring', 'Conflict Resolution', 'Communication',
 ];
 
 const projects = [
