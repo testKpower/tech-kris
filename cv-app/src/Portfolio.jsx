@@ -7,9 +7,13 @@ const experience = [
     company: 'PT Omni Digitama Internusa (Kawan Lama Internusa)',
     location: 'Bekasi, Indonesia',
     bullets: [
-      'Lead a Commerce Platform team of 5 Engineers and 2 QA across B2C and B2B commerce, driving hiring, performance management, 1:1s and measurable growth plans.',
-      'Resolve cross-team dependencies and competing priorities across Product, Business, Marketing, Design and QA, balancing timeline, tech debt and system reliability.',
-      'Tie delivery and reliability metrics to business outcomes—minimising downtime, protecting checkout completion, and building an internal AI agent with Mastra AI for launch guidance and risk checks.',
+      'Lead a cross-functional Commerce Platform team of 5 Engineers and 2 QA across B2C and B2B commerce, driving structured 1:1s, direct feedback, performance gap identification, and measurable improvement plans.',
+      'Drive technical hiring, candidate evaluation, and structured onboarding to build sustainable team capability and clear service ownership.',
+      'Resolve competing priorities and cross-team dependencies across Product, Business, Marketing, Design, and QA to keep shared delivery targets aligned.',
+      'Make explicit strategic trade-offs between business priority, delivery timeline, technical debt, and system reliability before sprint lock so capacity and risks stay visible early.',
+      'Enforce code review standards, API contract discipline, and CI/CD release gates—sustaining an 85% rollback-free release rate and 67% faster deployments (15 to 5 minutes).',
+      'Tie observability (Grafana, New Relic, Microsoft Clarity, Google Chat alerts) to business outcomes, maintaining a 7-minute average MTTR and 80% fewer post-release Sev 2/3 defects to protect checkout and sales.',
+      'Built an internal AI agent with Mastra AI that turns authored technical documentation into setup guidance, expected outcomes, and pre-launch risk checks.',
     ],
   },
   {
