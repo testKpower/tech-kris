@@ -23,37 +23,19 @@ const experience = [
     location: 'Bekasi, Indonesia',
     bullets: [
       'Defined frontend architecture direction—evaluating Micro Frontend vs. Modular Monolith patterns, component architecture standards, and state management strategy across B2C and B2B commerce.',
-      'Owned web performance (Google Core Web Vitals), frontend security, observability standards, and technical-debt reduction across storefronts, checkout, CMS, marketing dashboards, and cross-brand account unification (10M+ customers, 2% error rate in 2025 via Clarity).',
-      'Managed workload distribution and delivery timelines for 6 frontend developers across multi-brand retail-commerce and event-page initiatives.',
-      'Ensured reliable Express.js API integrations, UI implementation quality, and release readiness in close coordination with Product and QA.',
+      'Owned web performance (Google Core Web Vitals), frontend security, observability, and technical-debt reduction across storefronts, checkout, CMS, marketing dashboards, and cross-brand account unification (10M+ customers, 2% error rate in 2025 via Clarity).',
+      'Managed workload distribution, Express.js API integrations, UI quality, and release readiness for 6 frontend developers across retail-commerce and event-page initiatives in close coordination with Product and QA.',
       'Interviewed 3 developer candidates, mentored 6 Engineers and 5 Interns—with 4 Engineers promoted across 2024–2025 and 4 developed to lead projects independently since 2025.',
     ],
   },
   {
-    period: 'Mar 2020 — Feb 2022',
+    period: 'Mar 2019 — Feb 2022',
     title: 'Frontend Engineer',
     company: 'PT Omni Digitama Internusa (Kawan Lama Internusa)',
     location: 'Bekasi, Indonesia',
     bullets: [
       'Co-owned a self-serve campaign CMS and built mobile product-detail experiences in React Native.',
-    ],
-  },
-  {
-    period: 'Mar 2019 — Feb 2020',
-    title: 'Frontend Developer',
-    company: 'PT Omni Digitama Internusa (Kawan Lama Internusa)',
-    location: 'Bekasi, Indonesia',
-    bullets: [
-      'Developed customer-facing retail-commerce features and supported product delivery with frontend implementation and QA collaboration.',
-    ],
-  },
-  {
-    period: 'Mar 2018 — Feb 2019',
-    title: 'Frontend Developer Intern',
-    company: 'PT Omni Digitama Internusa (Kawan Lama Internusa)',
-    location: 'Bekasi, Indonesia',
-    bullets: [
-      'Resolved production issues in e-commerce product-detail flows and built responsive order-management interfaces.',
+      'Developed customer-facing retail-commerce features and collaborated with QA on release delivery.',
     ],
   },
 ];
@@ -108,18 +90,12 @@ const achievements = [
   },
 ];
 
-const languages = [
-  { name: 'Indonesian', level: 'Native', score: 5 },
-  { name: 'English', level: 'Intermediate', score: 3 },
-];
-
 const courses = [
   { title: 'Generative AI Discovery', issuer: 'Google Cloud · Jul 2024' },
   { title: 'AWS Cloud Financial Management for Builders', issuer: 'AWS · Nov 2023' },
   { title: 'Architecting on AWS', issuer: 'AWS · Nov 2023' },
   { title: 'AWS Technical Essentials', issuer: 'AWS · Oct 2023' },
   { title: 'Modern Architecture on AWS Cloud', issuer: 'AWS · Sep 2022' },
-  { title: 'Speaker — BINUS Virtual Job Expo 35', issuer: 'BINUS University · Dec 2020' },
 ];
 
 export default function Portfolio() {
@@ -236,27 +212,6 @@ export default function Portfolio() {
                     <strong className="text-[1.15rem] leading-none text-[#1684ef]">{item.metric}</strong>
                   </div>
                   <p className="mt-0.5 text-[#333]">{item.text}</p>
-                </li>
-              ))}
-            </ul>
-          </ResumeSection>
-
-          <ResumeSection label="Languages">
-            <ul className="space-y-2">
-              {languages.map((lang) => (
-                <li key={lang.name} className="flex items-center justify-between gap-2">
-                  <div>
-                    <strong className="block leading-tight">{lang.name}</strong>
-                    <span className="text-[0.75rem] text-[#555]">{lang.level}</span>
-                  </div>
-                  <div className="flex gap-1" aria-label={`${lang.name} proficiency ${lang.score} of 5`}>
-                    {[1, 2, 3, 4, 5].map((dot) => (
-                      <span
-                        key={dot}
-                        className={`inline-block size-2.5 rounded-full ${dot <= lang.score ? 'bg-[#1684ef]' : 'bg-[#dcdcdc]'}`}
-                      />
-                    ))}
-                  </div>
                 </li>
               ))}
             </ul>
