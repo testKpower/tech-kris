@@ -150,9 +150,9 @@ export default function Portfolio() {
         <img
           src={`${import.meta.env.BASE_URL}photo/kristian-640.jpg`}
           alt="Kristian Handoko Wijaya"
-          width="96"
-          height="96"
-          className="size-20 shrink-0 rounded-full border-2 border-[#e5e7eb] object-cover object-[center_top] sm:size-24 print:size-20"
+          width="128"
+          height="128"
+          className="size-24 shrink-0 rounded-full border-2 border-[#e5e7eb] object-cover object-[center_top] sm:size-32 print:size-28"
         />
       </header>
 
