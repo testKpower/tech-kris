@@ -25,6 +25,8 @@ const experience = [
       'Defined frontend architecture direction—evaluating Micro Frontend vs. Modular Monolith patterns, component architecture standards, and state management strategy across B2C and B2B commerce.',
       'Owned web performance (Google Core Web Vitals), frontend security, observability, and technical-debt reduction across storefronts, checkout, CMS, marketing dashboards, and cross-brand account unification (10M+ customers, 2% error rate in 2025 via Clarity).',
       'Managed workload distribution, Express.js API integrations, UI quality, and release readiness for 6 frontend developers across retail-commerce and event-page initiatives in close coordination with Product and QA.',
+      'Established frontend code review standards, reusable UI guidelines, and shared documentation to maintain consistent code quality across multi-brand teams.',
+      'Partnered with Product, Design, and backend teams during sprint planning to surface technical dependencies, scope trade-offs, and release risks early.',
       'Interviewed 3 developer candidates, mentored 6 Engineers and 5 Interns—with 4 Engineers promoted across 2024–2025 and 4 developed to lead projects independently since 2025.',
     ],
   },
@@ -34,7 +36,9 @@ const experience = [
     company: 'PT Omni Digitama Internusa (Kawan Lama Internusa)',
     location: 'Bekasi, Indonesia',
     bullets: [
-      'Co-owned a self-serve campaign CMS and built mobile product-detail experiences in React Native.',
+      'Co-owned a self-serve campaign CMS for microsites, banners, reusable content blocks, and pop-ups across multi-brand retail campaigns.',
+      'Built the mobile app Product Detail Page in React Native and styled-components for smoother shopping experiences.',
+      'Modernised campaign-CMS build tooling through React Scripts, Webpack, and Babel upgrades to improve maintainability.',
     ],
   },
   {
@@ -43,7 +47,9 @@ const experience = [
     company: 'PT Omni Digitama Internusa (Kawan Lama Internusa)',
     location: 'Bekasi, Indonesia',
     bullets: [
-      'Developed customer-facing retail-commerce features and supported product delivery with frontend implementation and QA collaboration.',
+      'Developed customer-facing retail-commerce features across multi-brand storefronts with responsive UI implementation.',
+      'Collaborated closely with Product, Design, and QA teams to validate acceptance criteria and ensure stable feature releases.',
+      'Integrated frontend components with backend APIs and resolved cross-browser compatibility and layout defects.',
     ],
   },
   {
@@ -52,7 +58,9 @@ const experience = [
     company: 'PT Omni Digitama Internusa (Kawan Lama Internusa)',
     location: 'Bekasi, Indonesia',
     bullets: [
-      'Resolved production issues in e-commerce product-detail flows and built responsive order-management interfaces.',
+      'Resolved production issues on the e-commerce Product Detail Page using React.js, Express.js, Redis, Redux, and Bootstrap 3.',
+      'Built responsive HTML scaffolding for the desktop and mobile order-management dashboard.',
+      'Supported the engineering team in debugging storefront defects and verifying fixes with QA prior to release.',
     ],
   },
 ];
@@ -126,7 +134,7 @@ const courses = [
 
 export default function Portfolio() {
   return (
-    <div className="overflow-x-auto bg-white print:overflow-visible">
+    <div className="min-h-screen overflow-x-auto bg-white print:min-h-0 print:overflow-visible">
     <main className="portfolio-page mx-auto min-w-[760px] max-w-[900px] bg-white px-10 py-10 text-[13px] leading-[1.35] text-[#1d1d1b] print:min-w-0 print:max-w-none print:px-0 print:py-0">
       <div className="mb-5 flex items-center justify-between gap-3 print:hidden">
         <a
@@ -196,12 +204,14 @@ export default function Portfolio() {
             <p className="mt-1 font-bold text-[#1684ef]">Master of Informatics · 2024</p>
             <p>Bachelor of Informatics · 2019</p>
           </ResumeSection>
+        </div>
 
+        <aside>
           <ResumeSection label="Skills">
-            <div className="grid grid-cols-[1.4fr_1fr] gap-6">
+            <div className="grid grid-cols-[1.35fr_1fr] gap-4">
               <div>
-                <h3 className="mb-2 text-[0.75rem] font-bold uppercase tracking-wider text-[#1684ef]">Hard Skills</h3>
-                <ul className="space-y-1.5 p-0 list-none">
+                <h3 className="mb-1.5 text-[0.72rem] font-bold uppercase tracking-wider text-[#1684ef]">Hard Skills</h3>
+                <ul className="list-none space-y-1.5 p-0 text-[12px]">
                   {hardSkillGroups.map(([group, items]) => (
                     <li key={group} className="leading-snug">
                       <strong className="text-[#1d1d1b]">{group}:</strong>{' '}
@@ -211,22 +221,31 @@ export default function Portfolio() {
                 </ul>
               </div>
               <div>
-                <h3 className="mb-2 text-[0.75rem] font-bold uppercase tracking-wider text-[#1684ef]">Soft Skills</h3>
-                <ul className="flex list-none flex-wrap gap-x-3 gap-y-1.5 p-0">
+                <h3 className="mb-1.5 text-[0.72rem] font-bold uppercase tracking-wider text-[#1684ef]">Soft Skills</h3>
+                <ul className="flex list-none flex-wrap gap-x-2.5 gap-y-1.5 p-0 text-[12px]">
                   {softSkills.map((skill) => <li key={skill} className="border-b border-[#bbb] pb-0.5 font-semibold">{skill}</li>)}
                 </ul>
               </div>
             </div>
           </ResumeSection>
-        </div>
 
-        <aside>
           <ResumeSection label="Projects">
             <ul className="space-y-2.5">
               {projects.map((p) => (
                 <li key={p.title} className="border-b border-dashed border-[#c9c9c9] pb-2.5 last:border-b-0 print:break-inside-avoid">
                   <strong className="block text-[#1684ef]">{p.title}</strong>
                   <span>{p.detail}</span>
+                </li>
+              ))}
+            </ul>
+          </ResumeSection>
+
+          <ResumeSection label="Training & courses">
+            <ul className="space-y-2">
+              {courses.map((c) => (
+                <li key={c.title} className="border-b border-dashed border-[#c9c9c9] pb-2 last:border-b-0 print:break-inside-avoid">
+                  <strong className="block leading-snug text-[#1684ef]">{c.title}</strong>
+                  <span className="text-[0.75rem] text-[#555]">{c.issuer}</span>
                 </li>
               ))}
             </ul>
@@ -241,17 +260,6 @@ export default function Portfolio() {
                     <strong className="text-[1.15rem] leading-none text-[#1684ef]">{item.metric}</strong>
                   </div>
                   <p className="mt-0.5 text-[#333]">{item.text}</p>
-                </li>
-              ))}
-            </ul>
-          </ResumeSection>
-
-          <ResumeSection label="Training & courses">
-            <ul className="space-y-2">
-              {courses.map((c) => (
-                <li key={c.title} className="border-b border-dashed border-[#c9c9c9] pb-2 last:border-b-0 print:break-inside-avoid">
-                  <strong className="block leading-snug text-[#1684ef]">{c.title}</strong>
-                  <span className="text-[0.75rem] text-[#555]">{c.issuer}</span>
                 </li>
               ))}
             </ul>
