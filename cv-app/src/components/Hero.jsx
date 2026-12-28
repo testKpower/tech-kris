@@ -72,7 +72,7 @@ export default function Hero() {
           ) : (
             <img
               ref={img}
-              src={`${import.meta.env.BASE_URL}photo/kristian-640.jpg`}
+              src={`${import.meta.env.BASE_URL}photo/foto33.jpeg`}
               alt="Portrait of Kristian Handoko Wijaya"
               width="520"
               height="520"

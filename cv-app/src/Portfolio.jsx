@@ -163,7 +163,7 @@ export default function Portfolio() {
           </address>
         </div>
         <img
-          src={`${import.meta.env.BASE_URL}photo/kristian-640.jpg`}
+          src={`${import.meta.env.BASE_URL}photo/foto33.jpeg`}
           alt="Kristian Handoko Wijaya"
           width="160"
           height="160"
